@@ -1,0 +1,11 @@
+inside of docs/tickets, kindly write the implementation plan to perform changes. Please follow the following criteria for the plan:
+
+1. each task within the ticket should be numbered, starting from 1
+2. each task must show the file or files to be modified, with the line of
+code that will be added, changed or removed
+3. each task must have a status field (status: pending|inprogress|completed)
+4. when each task is completed, prompt the user to test IF this is a testable increment.
+
+Above these steps, kindly add a description of what this task is and why.
+
+In all things, please be very concise.

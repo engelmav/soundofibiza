@@ -17,3 +17,8 @@
 
 # macOS
 .DS_Store
+
+# Service-account keys (Search Console / Google Cloud) — never commit secrets
+*gsc*.json
+*service-account*.json
+*.sa.json

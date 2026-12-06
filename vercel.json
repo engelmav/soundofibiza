@@ -1,9 +1,10 @@
 {
-  "rewrites": [
+  "redirects": [
     {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "balloonpalace.soundofibiza.com" }],
-      "destination": "/balloon-palace/:path*"
+      "destination": "https://www.soundofibiza.com/",
+      "permanent": true
     }
   ]
 }

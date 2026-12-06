@@ -47,10 +47,11 @@ export const PROFILES = {
   // title "Sound of Ibiza". For bidirectional corroboration, set this Page's
   // "Website" field to SITE_ORIGIN (see SEO_STRATEGY.md / SEO_TICKETS.md Task 2.2).
   facebook: 'https://www.facebook.com/people/Sound-of-Ibiza/61578814337702/',
-  // TODO(user): paste the Google Business Profile / Google Maps URL for the
-  // business (the "Share" link from the Maps listing). This is the single
-  // biggest local-ranking lever and the GBP side of the entity corroboration.
-  googleBusinessProfile: null,
+  // Google Business Profile short link (owner-supplied 2026-11-06; the "/review"
+  // suffix was dropped because that path opens the write-a-review form, not the
+  // profile). Resolves to the "Sound of Ibiza - Speaker Rentals" listing. The GBP
+  // website field points to SITE_ORIGIN (owner-confirmed), so the link is mutual.
+  googleBusinessProfile: 'https://g.page/r/CWtbm7RLGTBEEBM',
   // Optional — fill in if/when they exist.
   instagram: null,
   youtube: null,

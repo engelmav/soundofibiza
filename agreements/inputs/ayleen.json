@@ -1,0 +1,20 @@
+{
+  "_comment": "One file per rental. Omit lessee_last to print [LAST NAME]; set it to \"\" to leave it out. Omit lessee_address to print [STREET ADDRESS]. Dates: YYYY-MM-DD HH:MM (24h). Optional: security_deposit, rental_fee, late_fee_per_day, rental_days, agreement_date, output.",
+  "lessee_first": "Ayleen",
+  "lessee_last": "",
+  "lessee_address": "27 Unit E Greenbrook Rd, North Plainfield, NJ 07063",
+  "delivery": "2026-12-05 15:00",
+  "pickup": "2026-12-06 09:00",
+  "items": [
+    {
+      "id": "mackie-thump-210",
+      "qty": 2
+    },
+    {
+      "id": "speaker-stand"
+    },
+    {
+      "id": "bluetooth-receiver"
+    }
+  ]
+}

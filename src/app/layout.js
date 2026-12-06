@@ -1,5 +1,6 @@
 import './globals.css';
 import Script from 'next/script';
+import SiteHeader from './SiteHeader';
 import { SITE_ORIGIN, homepageJsonLd } from '../lib/business';
 
 export const metadata = {
@@ -64,7 +65,10 @@ export default function RootLayout({ children }) {
           `}
         </Script>
       </head>
-      <body>{children}</body>
+      <body>
+        <SiteHeader />
+        {children}
+      </body>
     </html>
   );
 } 

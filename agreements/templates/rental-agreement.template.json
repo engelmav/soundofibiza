@@ -1,0 +1,136 @@
+{
+  "_comment": "Edit wording here. {placeholders} are filled from the rental input file. Basic <b></b> bold tags are allowed. Clause numbers are written out by hand.",
+  "document_title": "EQUIPMENT RENTAL AGREEMENT",
+  "business_name": "Sound of Ibiza",
+  "lessor": {
+    "name": "Vincent Engelmann",
+    "dba": "Sound of Ibiza",
+    "address": "45 Glen Ct, North Plainfield, NJ 07063"
+  },
+  "defaults": {
+    "security_deposit": 400,
+    "rental_fee": 120,
+    "late_fee_per_day": 99,
+    "rental_days": 1,
+    "acceptance_hours": 4
+  },
+  "catalog": {
+    "mackie-thump-210": {
+      "name": "Mackie Thump 210",
+      "description": "Mackie Thump 210 PA Speaker with case, power & XLR cables",
+      "description_plural": "Mackie Thump 210 PA Speakers with cases, power & XLR cables",
+      "unit_value": 349
+    },
+    "speaker-stand": {
+      "name": "Speaker Stand",
+      "description": "Black speaker stand, adjustable",
+      "description_plural": "Black speaker stands, adjustable",
+      "unit_value": 47
+    },
+    "bluetooth-receiver": {
+      "name": "Bluetooth Receiver",
+      "description": "B3 Professional XLR Bluetooth v5.1 Music Receiver",
+      "description_plural": "B3 Professional XLR Bluetooth v5.1 Music Receivers",
+      "unit_value": 109
+    },
+    "alto-ts18s": {
+      "name": "ALTO TS18S",
+      "description": "ALTO TS18S Powered Subwoofer",
+      "description_plural": "ALTO TS18S Powered Subwoofers",
+      "unit_value": 799
+    }
+  },
+  "intro_clauses": [
+    {
+      "title": "1. THE PARTIES:",
+      "text": "This Equipment Rental Agreement (the \"Agreement\") between: <b>{lessor_name}</b> (dba {lessor_dba}) with a mailing address of {lessor_address} (\"Lessor\"), AND <b>{lessee_name}</b>, with a mailing address of {lessee_address} (\"Lessee\"), is made and entered into upon the following date: <b>{agreement_date}</b>."
+    },
+    {
+      "plain": true,
+      "text": "Lessor and Lessee are each referred to herein as a party and, collectively, as the parties."
+    },
+    {
+      "title": "2. DETAILS:",
+      "text": "In consideration of the lease rental payments, the Lessor hereby agrees to lease to the Lessee, and the Lessee hereby agrees to lease from the Lessor, the following described equipment(s) belonging to Lessor:",
+      "table": true
+    }
+  ],
+  "terms_clauses": [
+    {
+      "title": "3. LOCATION:",
+      "text": "Above equipment(s) to be used at the following location: <b>{lessee_address}</b>. Equipment shall not be moved unless otherwise agreed to in writing by the Lessor. If Equipment is moved from the above location for any reason, Lessee must immediately notify Lessor of the location of the Equipment."
+    },
+    {
+      "title": "4. LEASE TERM:",
+      "text": "Delivery: <b>{delivery}</b>. Pickup: <b>{pickup}</b>. Rental period charged: <b>{rental_period}</b>."
+    },
+    {
+      "title": "5. PAYMENT TERMS:",
+      "text": "A <b>{deposit}</b> security deposit shall be collected from the Lessee upon delivery of the equipment. The rental fee is <b>{rental_fee}</b> for {days_words}. Upon successful pickup and inspection of the equipment, the Lessor shall return the balance of <b>{refund}</b> to the Lessee.",
+      "bullets": [
+        "Security Deposit of {deposit} due at delivery of equipment.",
+        "Rental Fee: {rental_fee} (deducted from deposit).",
+        "Refund of {refund} returned to Lessee at pickup, less any applicable fees."
+      ]
+    },
+    {
+      "title": "6. ADDITIONAL CHARGES:",
+      "text": "Leased items not returned on the agreed-upon pickup time ({pickup}) shall be subject to a late fee of <b>{late_fee} per day</b> for every day the equipment has not been returned."
+    },
+    {
+      "title": "7. DELIVERY & RETURN OF EQUIPMENT:",
+      "text": "Equipment(s) will be delivered on <b>{delivery}</b> to the following location: {lessee_address}. Equipment(s) will be picked up by Lessor on <b>{pickup}</b>."
+    },
+    {
+      "title": "8. ACCEPTANCE OF EQUIPMENT:",
+      "text": "Lessee shall inspect each item and piece of Equipment upon delivery and within the scope of this Agreement. Lessee shall have {acceptance_hours} hours from the time of delivery to notify Lessor of any discrepancies. If for any reason Lessee claims that the Equipment does not conform to that described in this Agreement, Lessee may return the Equipment and receive a full refund of the deposit and all other payments made."
+    }
+  ],
+  "fixed_clauses": [
+    {
+      "title": "9. LOSS OR DAMAGE:",
+      "text": " In the event of loss or damage to the equipment, an amount necessary to repair or compensate for the damage will be due and may be withheld from the security deposit by the Lessor. Any damage or loss of the equipment exceeding the amount of the security deposit shall be the responsibility of the Lessee."
+    },
+    {
+      "title": "10. ALTERATIONS:",
+      "text": " The Lessee shall not make any modifications or alterations to the Equipment without the Lessor's prior written consent. All modifications made are the property of the Lessor."
+    },
+    {
+      "title": "11. MAINTENANCE AND REPAIR:",
+      "text": " The Lessee shall maintain the Equipment in good working order at its own expense, allowing for reasonable wear and tear. These costs include labor, materials, parts, and similar items."
+    },
+    {
+      "title": "12. NO WARRANTY:",
+      "text": " Lessor makes no warranty, express or implied, with respect to leased equipment. Lessee assumes responsibility for the condition of equipment."
+    },
+    {
+      "title": "13. TERMINATION:",
+      "text": " This Agreement may be terminated immediately in case one of the Parties breaches this Agreement."
+    },
+    {
+      "title": "14. SEVERABILITY:",
+      "text": " If any term or provision of this Agreement is invalid, illegal, or unenforceable in any jurisdiction, such invalidity, illegality, or unenforceability shall not affect any other term or provision of this Agreement or invalidate or render unenforceable such term or provision in any other jurisdiction."
+    },
+    {
+      "title": "15. AMENDMENTS:",
+      "text": " This Agreement may only be amended, modified, or supplemented by an agreement in writing signed by each Party hereto."
+    },
+    {
+      "title": "16. INDEMNITY:",
+      "text": " Lessee covenants and agrees to indemnify and hold harmless Lessor, its subsidiaries, affiliates, and their respective officers, agents, partners, and employees from and against any and all losses, claims, damages, and liabilities to persons or property, or legal proceedings instituted or threatened, including costs suffered or incurred, arising out of Lessee's use of the Equipment."
+    },
+    {
+      "title": "17. ENTIRE AGREEMENT:",
+      "text": " This Agreement contains the entire agreement and understanding among the Parties hereto with respect to the subject matter hereof, and supersedes all prior agreements, understandings, inducements and conditions, express or implied, oral or written, of any nature whatsoever with respect to the subject matter hereof."
+    },
+    {
+      "title": "18. HEADINGS FOR CONVENIENCE:",
+      "text": " All Headings herein are for convenience or reference only and do not constitute part of this Agreement and shall not be deemed to limit or otherwise affect any of the provisions hereof."
+    },
+    {
+      "title": "19. GOVERNING LAW:",
+      "text": " This Agreement shall be construed and governed in accordance with the laws of the State of New Jersey."
+    }
+  ],
+  "closing_line": "By signing this lease, Lessee agrees to the terms and conditions set forth in this Agreement."
+}

@@ -181,7 +181,7 @@ Set `PROFILES.facebook` to the real Facebook Page URL; it then appears in `sameA
 >   Page's name + phone match the site NAP (Task 2.4).
 
 ### Task 2.3 — Create/claim the Google Business Profile (SAB) + wire URL — 2pt
-**Status:** blocked (needs owner facts)
+**Status:** complete (code, 2026-11-06); GBP exists, Website field → `https://www.soundofibiza.com` (owner-confirmed). `PROFILES.googleBusinessProfile = 'https://g.page/r/CWtbm7RLGTBEEBM'` (profile short link; the owner's `/review` link opens the review form so the suffix was dropped). Not yet deployed. GBP listing name appears as "Sound of Ibiza - Speaker Rentals" vs site `BUSINESS.name` "Sound of Ibiza" - review in Task 2.4.
 Create or claim the GBP as a **service-area business** (no public address), set its service
 area to match `AREA_SERVED`, set its Website to `https://www.soundofibiza.com`, set its
 category (e.g. "Audio visual equipment rental service"), and set

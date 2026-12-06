@@ -6,6 +6,8 @@ body {
     min-height: 100vh;
     background-color: #1a1a1a;
     margin: 0;
+    box-sizing: border-box;
+    padding-top: 73px;
 }
 
 .container {
@@ -18,9 +20,10 @@ body {
 }
 
 h1 {
+    font-family: 'Orbitron', sans-serif;
     text-align: center;
     color: #e0e0e0;
-    font-weight: 400;
+    font-weight: 700;
     letter-spacing: 1px;
 }
 
@@ -119,3 +122,92 @@ button:hover {
     color: #fca5a5;
     border: 1px solid #ef4444;
 } 
+/* Site header (fixed so it does not affect the centered body layout) */
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: rgba(13, 13, 20, 0.85);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid #2a2a3a;
+}
+
+.site-header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #e6e6f2;
+    text-decoration: none;
+}
+
+.brand-mark {
+    border-radius: 10px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.brand-tagline {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.7rem;
+    color: #8a8aa0;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.header-link {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    color: #8a8aa0;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.header-link:hover {
+    color: #e6e6f2;
+}
+
+.header-cta {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.7rem 1.4rem;
+    border-radius: 8px;
+    border: 1px solid #3b82f6;
+    background: #3b82f6;
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.header-cta:hover {
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+@media (max-width: 480px) {
+    .brand-tagline { display: none; }
+}

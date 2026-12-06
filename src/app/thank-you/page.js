@@ -1,5 +1,6 @@
 export const metadata = {
   title: 'Request Received | Premium Event Sound Rental',
+  robots: { index: false, follow: false },
 };
 
 export default function ThankYouPage() {

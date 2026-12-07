@@ -10,6 +10,7 @@ export default function SiteHeader() {
           </span>
         </a>
         <nav className="header-nav">
+          <a href="/wedding-sound-system-rental" className="header-link">Weddings</a>
           <a href="/speaker-and-microphone-rental" className="header-link">Speaker Rentals</a>
           <a href="/#rental-form" className="header-cta">Get a Quote</a>
         </nav>

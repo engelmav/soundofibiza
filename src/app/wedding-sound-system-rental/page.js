@@ -44,27 +44,20 @@ export default function WeddingSoundSystemRentalPage() {
 
       <p>
         {/* TODO: Opening paragraph - what you offer for weddings, in one or two sentences */}
+        Sound of Ibiza offers high quality, impactful audio for weddings and engagement parties. This gives brides and grooms (and fiances!) an economical way to bring music and announcements to their event without investing in an entire DJ setup.
       </p>
-
-      <section>
-        <h2>Ceremony and reception audio</h2>
-        <p>
-          {/* TODO: How ceremony and reception sound differ. Who uses the mics (officiant, couple, 
-               toasts), when they're used, music for reception */}
-        </p>
-      </section>
 
       <section>
         <h2>Microphones</h2>
         <p>
-          {/* TODO: Which mics you provide (wireless, handheld, lapel) and how many */}
+          We offer both wired and wireless microphones based on your needs. Wireless microphones are great for providing a dynamic environment where you can easily pass the mic to your friends and family.
         </p>
       </section>
 
       <section>
         <h2>Indoor and outdoor venues</h2>
         <p>
-          {/* TODO: What changes in your setup for indoor versus outdoor venues */}
+          Our speakers, microphone and Bluetooth kits can be rented for both indoor and outdoor venues. Make sure you have a tent if rain is forecasted!
         </p>
       </section>
 
@@ -72,6 +65,7 @@ export default function WeddingSoundSystemRentalPage() {
         <h2>Delivery, setup and teardown</h2>
         <p>
           {/* TODO: Arrival time, how long setup and teardown take, what you work around */}
+          Sound of Ibiza performs set up and teardown of its events, providing the opportunity to also give renters the low-down on how to use. We offer support during your ceremony as well, either via phone or in-person if requested.
         </p>
       </section>
 
@@ -79,35 +73,63 @@ export default function WeddingSoundSystemRentalPage() {
         <h2>What's included</h2>
         <p>
           {/* TODO: What the base price includes and what costs extra */}
+          The base price of $199 for a high quality, stereo PA system for music and voice, with an additional $299 for the inclusion of an 18" subwoofer. We recommend the subwoofer for events of greater than 40 people, especially if you and your bride or groom are music lovers! It will work great for pop, rap, EDM, bachata and reggaeton!
         </p>
       </section>
-
-      <section>
-        <h2>DJs and bands</h2>
-        <p>
-          {/* TODO: Whether and how you work with DJs or bands (hookup, shared equipment) */}
-        </p>
-      </section>
-
       <section>
         <h2>A recent wedding</h2>
         <p>
-          {/* TODO: Your wedding job story - town, venue type, guest count, what was asked,
-               what you brought, how ceremony/reception differed, setup logistics, how it went.
-               Only publish facts you can stand behind. */}
+          We recently provided our speaker system to a wedding in Springfield, NJ! The bridge and groom were a pleasure to work with, and the sound was amazing.
         </p>
+
+        <blockquote style={{
+          borderLeft: '4px solid #3b82f6',
+          paddingLeft: '1.5rem',
+          marginTop: '2rem',
+          marginBottom: '2rem',
+          fontStyle: 'italic',
+          color: '#b0b0b0'
+        }}>
+          <p>
+            Sound of Ibiza was a pleasure to deal with for my wedding reception this past weekend. He explained everything in detail to those making speeches/ controlling music. He was communicative throughout the booking process, delivery & set up was a breeze and all of the equipment was in great condition. Would recommend Sound of Ibiza to anyone in need of speaker rentals!
+          </p>
+          <footer style={{
+            marginTop: '1rem',
+            fontSize: '0.9rem',
+            fontStyle: 'normal'
+          }}>
+            — Emily
+          </footer>
+        </blockquote>
       </section>
 
       <section>
         <h2>Wedding sound questions</h2>
-        {/* TODO: Add FAQ entries. Example:
         <div>
           <h3 style={{ color: '#e0e0e0', textAlign: 'center', fontWeight: 400 }}>
             How early do you arrive to set up?
           </h3>
-          <p>Your answer here...</p>
+          <p>You decide. If you need us to start early, we'll work with you on your schedule</p>
         </div>
-        */}
+        <div>
+          <h3 style={{ color: '#e0e0e0', textAlign: 'center', fontWeight: 400 }}>
+            Do you have Bluetooth?
+          </h3>
+          <p>Yes! Bluetooth comes free on all rentals.</p>
+        </div>
+        <div>
+          <h3 style={{ color: '#e0e0e0', textAlign: 'center', fontWeight: 400 }}>
+            How much is the deposit?
+          </h3>
+          <p>The deposit is $400</p>
+        </div>
+        <div>
+          <h3 style={{ color: '#e0e0e0', textAlign: 'center', fontWeight: 400 }}>
+            What payment methods do you accept?
+          </h3>
+          <p>We accept Zelle and Venmo, and can accept credit cards as necessary via Stripe</p>
+        </div>
+
       </section>
 
       <h2>Request a quote for your wedding</h2>

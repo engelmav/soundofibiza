@@ -211,3 +211,107 @@ button:hover {
 @media (max-width: 480px) {
     .brand-tagline { display: none; }
 }
+
+/* Mobile hamburger + drawer */
+.nav-toggle,
+.nav-backdrop {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    /* solid header so the drawer behind it never shows through */
+    .site-header {
+        backdrop-filter: none;
+        background: #0d0d14;
+    }
+
+    .nav-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        width: 44px;
+        height: 44px;
+        padding: 10px;
+        background: #0d0d14;
+        border: 1px solid #2a2a3a;
+        border-radius: 8px;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+        outline: none;
+        position: relative;
+        z-index: 102;
+    }
+
+    .nav-toggle:hover,
+    .nav-toggle:active,
+    .nav-toggle:focus,
+    .nav-toggle:focus-visible {
+        background: #0d0d14;
+        outline: none;
+    }
+
+    .nav-toggle-bar {
+        display: block;
+        height: 2px;
+        width: 100%;
+        background: #e6e6f2;
+        border-radius: 2px;
+        transition: transform 0.25s, opacity 0.25s;
+    }
+
+    .nav-toggle.is-open .nav-toggle-bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle.is-open .nav-toggle-bar:nth-child(2) { opacity: 0; }
+    .nav-toggle.is-open .nav-toggle-bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .nav-backdrop {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.6);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.25s;
+        z-index: 100;
+    }
+
+    .nav-backdrop.is-open {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .header-nav {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: min(80vw, 320px);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.5rem;
+        padding: 5.5rem 1.5rem 1.5rem;
+        background: #0d0d14;
+        opacity: 1;
+        border-left: 1px solid #2a2a3a;
+        transform: translateX(100%);
+        visibility: hidden;
+        transition: transform 0.3s, visibility 0.3s;
+        z-index: 101;
+    }
+
+    .header-nav.is-open {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .header-link {
+        font-size: 1.05rem;
+        padding: 0.9rem 0.25rem;
+        border-bottom: 1px solid #2a2a3a;
+    }
+
+    .header-cta {
+        margin-top: 1rem;
+        text-align: center;
+    }
+}

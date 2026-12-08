@@ -11,8 +11,8 @@ const events = [
     description:
       "Sound of Ibiza delivered and set up pro audio speakers for an exciting and festive engagement party at VIP Events NJ in North Plainfield.",
     images: [
-      '/soi-mike-film-festival.webp',
-      '/soi-mike-film-festival2.webp'
+      '/engagement-party-1.jpeg',
+      '/engagement-party-2.jpeg'
     ]
   },
 

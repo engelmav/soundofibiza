@@ -74,7 +74,7 @@ Status values: pending | inprogress | completed
 ### 8. Pricing and packages page — **Blocked** on packages and publishable prices
 - Status: pending
 - File (new): `src/app/sound-system-rental-pricing/page.js`
-- Change: `metadata` with canonical `/sound-system-rental-pricing/`; `<h1>`; what the $199 per night includes, larger packages, price factors, deposit and booking terms; `<RentalForm />`.
+- Change: `metadata` with canonical `/sound-system-rental-pricing/`; `<h1>`; what the $120 per night includes, larger packages, price factors, deposit and booking terms; `<RentalForm />`.
 - Test: yes.
 
 ---

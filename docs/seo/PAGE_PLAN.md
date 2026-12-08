@@ -9,7 +9,7 @@ the facts the owner has to supply, and how to measure it. It follows the rules i
 ## Why these pages: the evidence
 
 The site today is one short homepage (about 50 visible words: "Premium Sound for Your Event",
-"Weddings • Corporate Events • Launch Parties", "starting at $199 per night", a form, and
+"Weddings • Corporate Events • Launch Parties", "starting at $120 per night", a form, and
 "Serving North Plainfield, NJ & surrounding areas"). Google already shows it for specific,
 high-intent searches, at ranks too low to be clicked.
 
@@ -130,9 +130,9 @@ or April, before shore season. Tier 3 depends on owner decisions.
 
 #### 4. Pricing and packages - `/sound-system-rental-pricing/`
 - **Targets:** the cost question from the GBP ("how much does it cost to rent a complete sound
-  system"), and supports every other page. The homepage already states "starting at $199 per
+  system"), and supports every other page. The homepage already states "starting at $120 per
   night".
-- **Must cover:** what $199 per night includes; larger packages; what changes the price
+- **Must cover:** what $120 per night includes; larger packages; what changes the price
   (event size, distance, extra mics or subwoofers, multi-day events); deposit and booking terms.
 - **Why it matters:** cost is one of the most common questions before booking, and answer
   engines tend to cite pages that give a direct price answer.

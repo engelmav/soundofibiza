@@ -41,7 +41,7 @@ const linkStyle = { color: '#3b82f6', textDecoration: 'underline' };
 
 export default function SpeakerAndMicrophoneRentalPage() {
   return (
-    <div className="container" style={{ maxWidth: '640px' }}>
+    <div className="container service-page" style={{ maxWidth: '640px' }}>
       <h1>Speaker and Microphone Rental</h1>
 
       <p>
@@ -87,9 +87,7 @@ export default function SpeakerAndMicrophoneRentalPage() {
       <section>
         <h2>Recent job: birthday party at VIP Events, North Plainfield</h2>
         <p>
-          Just wrapped a birthday party at VIP Events in North Plainfield—great venue with about 30
-          guests. We brought our Mackie Thump 210 speakers (two units) with Bluetooth adapter. The
-          room sounds fantastic, and the client was really excited about the setup.
+          We just rented two Mackie Thump 210 speakers for an engagement party at VIP Events in North Plainfield. The room sounded great and the customer was really excited about the setup.
         </p>
         <p>
           Venue:{' '}
@@ -153,7 +151,7 @@ export default function SpeakerAndMicrophoneRentalPage() {
           <h3 style={{ color: '#e0e0e0', textAlign: 'center', fontWeight: 400 }}>
             How much are the speakers per night?
           </h3>
-          <p>The speakers are $199 per night.</p>
+          <p>The speakers are $120 per night.</p>
         </div>
         <div>
           <h3 style={{ color: '#e0e0e0', textAlign: 'center', fontWeight: 400 }}>

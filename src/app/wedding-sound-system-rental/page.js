@@ -39,7 +39,7 @@ export const metadata = {
 
 export default function WeddingSoundSystemRentalPage() {
   return (
-    <div className="container" style={{ maxWidth: '640px' }}>
+    <div className="container service-page" style={{ maxWidth: '640px' }}>
       <h1>Wedding Sound System Rental</h1>
 
       <p>
@@ -73,7 +73,7 @@ export default function WeddingSoundSystemRentalPage() {
         <h2>What's included</h2>
         <p>
           {/* TODO: What the base price includes and what costs extra */}
-          The base price of $199 for a high quality, stereo PA system for music and voice, with an additional $299 for the inclusion of an 18" subwoofer. We recommend the subwoofer for events of greater than 40 people, especially if you and your bride or groom are music lovers! It will work great for pop, rap, EDM, bachata and reggaeton!
+          The base price of $120 for a high quality, stereo PA system for music and voice, with an additional $299 for the inclusion of an 18" subwoofer. We recommend the subwoofer for events of greater than 40 people, especially if you and your bride or groom are music lovers! It will work great for pop, rap, EDM, bachata and reggaeton!
         </p>
       </section>
       <section>

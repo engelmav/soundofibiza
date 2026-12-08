@@ -315,3 +315,8 @@ button:hover {
         text-align: center;
     }
 }
+
+/* Service pages: h2s use the same font as h1 */
+.service-page h2 {
+    font-family: 'Orbitron', sans-serif;
+}

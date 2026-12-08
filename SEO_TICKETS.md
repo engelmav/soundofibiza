@@ -204,7 +204,7 @@ JSON-LD, the Facebook Page, and the GBP. Fix any drift.
 ### Task 3.1 — Add a visible FAQ + `FAQPage` JSON-LD — 2pt
 **Status:** pending
 Add a short, visible FAQ to the homepage answering real service+place questions
-("Do you rent sound systems in North Plainfield, NJ?", "What's included in the $199/night
+("Do you rent sound systems in North Plainfield, NJ?", "What's included in the $120/night
 rental?", "Do you deliver and set up?"), and emit matching `FAQPage` JSON-LD (built from a
 new helper in `business.js` so Q&A text has one source). Answer-first phrasing is what AI
 Overviews / ChatGPT / Perplexity cite.

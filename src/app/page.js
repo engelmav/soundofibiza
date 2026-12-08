@@ -17,7 +17,7 @@ export default function HomePage() {
       />
       <p>High Quality, Pro Audio Systems</p>
       <p className="free-items">Complimentary delivery & setup</p>
-      <p className="price" style={{ fontSize: '2rem', fontWeight: '300', letterSpacing: '1px' }}>starting at $199 per night</p>
+      <p className="price" style={{ fontSize: '2rem', fontWeight: '300', letterSpacing: '1px' }}>starting at $120 per night</p>
       <DailyRandomizer />
       <RentalForm />
       <p style={{ textAlign: 'center', color: '#b0b0b0', fontSize: '0.9rem', marginTop: '2rem', fontStyle: 'italic' }}>
@@ -25,4 +25,4 @@ export default function HomePage() {
       </p>
     </div>
   );
-} 
+}

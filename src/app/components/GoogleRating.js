@@ -28,7 +28,7 @@ export default function GoogleRating() {
             fontSize: '0.9rem'
           }}
         >
-          (5 Google reviews)
+          Google Reviews
         </a>
       </div>
       <div style={{ 

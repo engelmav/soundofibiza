@@ -90,7 +90,7 @@ export default function RentalForm() {
           required
         />
         <button type="submit" disabled={isSubmitting}>
-          {isSubmitting ? 'Submitting...' : 'Submit Rental Request'}
+          {isSubmitting ? 'Checking...' : 'Check Availability'}
         </button>
       </form>
       <div

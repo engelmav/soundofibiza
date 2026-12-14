@@ -43,6 +43,7 @@ export default function SiteHeader() {
         <nav id="site-nav" className={`header-nav${open ? " is-open" : ""}`}>
           <a href="/wedding-sound-system-rental" className="header-link" onClick={close}>Weddings</a>
           <a href="/speaker-and-microphone-rental" className="header-link" onClick={close}>Speaker Rentals</a>
+          <a href="/how-to-use-our-subwoofer" className="header-link" onClick={close}>Subwoofer Guide</a>
           <a href="/#rental-form" className="header-cta" onClick={close}>Get a Quote</a>
         </nav>
       </div>

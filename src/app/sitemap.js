@@ -12,5 +12,10 @@ export default function sitemap() {
       changeFrequency: 'monthly',
       priority: 0.8,
     },
+    {
+      url: `${SITE_ORIGIN}/how-to-use-our-subwoofer`,
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    },
   ];
 }

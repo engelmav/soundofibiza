@@ -13,6 +13,11 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: `${SITE_ORIGIN}/wedding-sound-system-rental`,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: `${SITE_ORIGIN}/how-to-use-our-subwoofer`,
       changeFrequency: 'monthly',
       priority: 0.6,

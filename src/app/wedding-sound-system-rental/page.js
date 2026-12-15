@@ -4,7 +4,7 @@ import RentalForm from '../RentalForm';
 // Set READY to true when the page is complete. While false, the page is marked
 // noindex so Google doesn't index an unfinished page.
 // ---------------------------------------------------------------------------
-const READY = false;
+const READY = true;
 
 const TITLE = 'Wedding Sound System Rental NJ | Sound of Ibiza';
 const DESCRIPTION =
@@ -44,7 +44,7 @@ export default function WeddingSoundSystemRentalPage() {
 
       <p>
         {/* TODO: Opening paragraph - what you offer for weddings, in one or two sentences */}
-        Sound of Ibiza offers high quality, impactful audio for weddings and engagement parties. This gives brides and grooms (and fiances!) an economical way to bring music and announcements to their event without investing in an entire DJ setup.
+        Sound of Ibiza offers high quality, impactful audio for weddings and engagement parties. This gives brides and grooms (and fiancés!) an economical way to bring music and announcements to their event without investing in an entire DJ setup.
       </p>
 
       <section>
@@ -79,7 +79,7 @@ export default function WeddingSoundSystemRentalPage() {
       <section>
         <h2>A recent wedding</h2>
         <p>
-          We recently provided our speaker system to a wedding in Springfield, NJ! The bridge and groom were a pleasure to work with, and the sound was amazing.
+          We recently provided our speaker system to a wedding in Springfield, NJ! The bride and groom were a pleasure to work with, and the sound was amazing.
         </p>
 
         <blockquote style={{

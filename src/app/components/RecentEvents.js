@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import Link from 'next/link';
 
 const events = [
   {
@@ -41,7 +42,7 @@ const events = [
     type: 'Wedding',
     title: 'Wedding Reception',
     description: 'Here we delivered a pair of pro speakers for a wedding celebration. The couple had it at an Elks lodge in Springfield, NJ. Incredible acoustics!!',
-
+    linkTo: '/wedding-sound-system-rental'
   },
   {
     date: 'August 2024',
@@ -90,31 +91,37 @@ export default function RecentEvents() {
         gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))',
         gap: '1.25rem'
       }}>
-        {events.map((event, index) => (
-          <div
-            key={index}
-            style={{
-              backgroundColor: '#1a1a1a',
-              border: '1px solid #333',
-              borderRadius: '8px',
-              padding: '1.5rem',
-              transition: 'all 0.3s ease',
-              cursor: event.videoUrl ? 'pointer' : 'default'
-            }}
-            onClick={() => {
-              if (event.videoUrl) {
-                window.open(event.videoUrl, '_blank', 'noopener,noreferrer');
-              }
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.borderColor = '#4285f4';
-              e.currentTarget.style.boxShadow = '0 4px 12px rgba(66, 133, 244, 0.3)';
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.borderColor = '#333';
-              e.currentTarget.style.boxShadow = 'none';
-            }}
-          >
+        {events.map((event, index) => {
+          const CardWrapper = event.linkTo ? Link : 'div';
+          const cardProps = event.linkTo 
+            ? { href: event.linkTo, style: { textDecoration: 'none', color: 'inherit' } }
+            : {};
+          
+          return (
+            <CardWrapper key={index} {...cardProps}>
+              <div
+                style={{
+                  backgroundColor: '#1a1a1a',
+                  border: '1px solid #333',
+                  borderRadius: '8px',
+                  padding: '1.5rem',
+                  transition: 'all 0.3s ease',
+                  cursor: (event.videoUrl || event.linkTo) ? 'pointer' : 'default'
+                }}
+                onClick={() => {
+                  if (event.videoUrl) {
+                    window.open(event.videoUrl, '_blank', 'noopener,noreferrer');
+                  }
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.borderColor = '#4285f4';
+                  e.currentTarget.style.boxShadow = '0 4px 12px rgba(66, 133, 244, 0.3)';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.borderColor = '#333';
+                  e.currentTarget.style.boxShadow = 'none';
+                }}
+              >
             <div style={{
               fontSize: '0.75rem',
               color: '#4285f4',
@@ -198,7 +205,9 @@ export default function RecentEvents() {
               </div>
             )}
           </div>
-        ))}
+        </CardWrapper>
+          );
+        })}
       </div>
     </div>
   );

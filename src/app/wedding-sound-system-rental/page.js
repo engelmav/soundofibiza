@@ -44,7 +44,7 @@ export default function WeddingSoundSystemRentalPage() {
 
       <p>
         {/* TODO: Opening paragraph - what you offer for weddings, in one or two sentences */}
-        Sound of Ibiza offers high quality, impactful audio for weddings and engagement parties. This gives brides and grooms (and fiancés!) an economical way to bring music and announcements to their event without investing in an entire DJ setup.
+        Sound of Ibiza offers high quality, impactful audio for weddings and engagement parties in North Plainfield, Somerset County, and throughout central New Jersey. This gives brides and grooms (and fiancés!) an economical way to bring music and announcements to their event without investing in an entire DJ setup.
       </p>
 
       <section>

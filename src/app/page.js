@@ -9,7 +9,13 @@ export default function HomePage() {
   return (
     <div className="container">
       <h1>Premium Sound for Your Event</h1>
-      <h2 className="subtitle">Weddings • Corporate Events • Parties</h2>
+      <div className="subtitle-list">
+        <a href="/wedding-sound-system-rental" className="subtitle-link">Weddings</a>
+        <span className="subtitle-separator">•</span>
+        <span>Corporate Events</span>
+        <span className="subtitle-separator">•</span>
+        <span>Parties</span>
+      </div>
       <GoogleRating />
       <Image
         src="/THUMP210-210XT_3qtrR.png"
@@ -22,8 +28,16 @@ export default function HomePage() {
       <p>High Quality, Pro Audio Systems</p>
       <p className="free-items">Complimentary delivery & setup at your event's location.</p>
       <p className="price" style={{ fontSize: '2rem', fontWeight: '300', letterSpacing: '1px' }}>starting at $120 per night</p>
-      <TestimonialCarousel />
-      <RentalForm />
+      
+      <div className="form-testimonial-wrapper">
+        <div className="form-column">
+          <RentalForm />
+        </div>
+        <div className="testimonial-column">
+          <TestimonialCarousel />
+        </div>
+      </div>
+      
       <PhoneCTA phoneNumber="917-655-7273" />
       <RecentEvents />
       <p style={{ textAlign: 'center', color: '#b0b0b0', fontSize: '0.9rem', marginTop: '2rem', fontStyle: 'italic' }}>

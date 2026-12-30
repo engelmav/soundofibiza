@@ -67,6 +67,7 @@ export const PROFILES = {
 export const AREA_SERVED = [
   { '@type': 'City', name: 'North Plainfield, NJ' },
   { '@type': 'AdministrativeArea', name: 'Somerset County, NJ' },
+  { '@type': 'City', name: 'New Brunswick, NJ' },
   { '@type': 'City', name: 'Westfield, NJ' },
   { '@type': 'City', name: 'Morristown, NJ' },
   { '@type': 'City', name: 'Bridgewater, NJ' },

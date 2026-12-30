@@ -13,6 +13,11 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: `${SITE_ORIGIN}/audio-rental-new-brunswick-nj`,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: `${SITE_ORIGIN}/wedding-sound-system-rental`,
       changeFrequency: 'monthly',
       priority: 0.8,

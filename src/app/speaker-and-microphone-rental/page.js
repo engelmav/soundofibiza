@@ -80,7 +80,7 @@ export default function SpeakerAndMicrophoneRentalPage() {
       <section>
         <h2>Pricing</h2>
         <p>
-          Our main speakers are rented at $120 per night. Adding the subwoofer is an additional $300.
+          Our main speakers are rented at $120 per night. Adding the subwoofer is an additional $299.
         </p>
       </section>
 
@@ -157,7 +157,13 @@ export default function SpeakerAndMicrophoneRentalPage() {
           <h3 style={{ color: '#e0e0e0', textAlign: 'center', fontWeight: 400 }}>
             What areas do you serve?
           </h3>
-          <p>We serve New Jersey, New York City and Philadelphia areas.</p>
+          <p>
+            We serve New Jersey, New York City and Philadelphia areas, including{' '}
+            <a href="/audio-rental-new-brunswick-nj" style={linkStyle}>
+              New Brunswick
+            </a>
+            .
+          </p>
         </div>
       </section>
 
